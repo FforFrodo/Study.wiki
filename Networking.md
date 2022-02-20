@@ -13,6 +13,6 @@ Is an **encryption protocol** for operating network services securely over an un
 Server-client architecture- connecting SSH client instances with an SSH server.
 
 #### 3 Principal hierarchical components:
-••The Transport layer•• provides server authentication, confidentiality and integrity.
-••The User authentication•• protocol validates the user to the server.
-••The connection protocol•• multiplexes the encrypted tunnel into multiple logical communication channels.
+- **The Transport layer** provides server authentication, confidentiality and integrity.
+- **The User authentication** protocol validates the user to the server.
+- **The connection protocol** multiplexes the encrypted tunnel into multiple logical communication channels.
