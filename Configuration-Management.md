@@ -38,12 +38,12 @@ An inventory file classifies nodes into groups:
 NAMES for nodes (webserver, databaseserver)
 
 NAMES point to specific machines within that environment:
-[webserver]
+`[webserver]
 web1.machine
 web2.machine
 web3.machine
 [databaseserver]
-db1.machine
+db1.machine`
 
 ### **How Ansible works**
 Ansible installed only on Local Machine (makes it Agentless).
