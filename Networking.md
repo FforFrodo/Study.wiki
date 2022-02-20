@@ -1,3 +1,11 @@
+### HTTP response codes:
+
+**Informational responses** ( 100 – 199 )
+**Successful responses** ( 200 – 299 )
+**Redirection messages** ( 300 – 399 )
+**Client error responses** ( 400 – 499 )
+**Server error responses** ( 500 – 599 )
+
 ### **Domain Name System**
 **DNS** is the hierarchical and decentralised naming system which identifies servers and resources reachable through **Internet Protocol (IP)** networks.
 They are used to map human friendly domain names to the numerical IP addresses which computers use to locate computers and devices across underlying network protocols.
