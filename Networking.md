@@ -37,3 +37,12 @@ Server-client architecture- connecting SSH client instances with an SSH server.
 - **The Transport layer** provides server authentication, confidentiality and integrity.
 - **The User authentication** protocol validates the user to the server.
 - **The connection protocol** multiplexes the encrypted tunnel into multiple logical communication channels.
+
+### **TCP v UDP**
+https://www.lifesize.com/en/blog/tcp-vs-udp/#:~:text=TCP%20is%20a%20connection%2Doriented,is%20only%20possible%20with%20TCP. 
+- TCP is a **connection-oriented protocol**.
+- UDP is a **connectionless protocol**.
+TCP is slower than UDP.
+TCP sequences data and can retransmit lost packets. It is used for HTTP, HTTPS, FTP, etc.
+UDP cannot guarantee delivery and does not sequence data with minimal error checking.
+It is used for Video streaming, DNS, VoIP, etc.
