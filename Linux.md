@@ -1,2 +1,2 @@
-### **Linus Operating Systems**
+### **Linux Operating Systems**
 ### **Linux Commands**
