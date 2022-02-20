@@ -7,4 +7,12 @@ Each Record has a type- Name & Number, an expiration time, a class, and type spe
 
 ### **Routing / Privacy / Security**
 ### **Transport Layer Security (TSL) [Formally SSL]**
+
 ### **Secure Shell Protocol (SSH)**
+Is an **encryption protocol** for operating network services securely over an unsecured network. It’s most notable applications are **remote login** and **command line** execution.
+Server-client architecture- connecting SSH client instances with an SSH server.
+
+#### 3 Principal hierarchical components:
+••The Transport layer•• provides server authentication, confidentiality and integrity.
+••The User authentication•• protocol validates the user to the server.
+••The connection protocol•• multiplexes the encrypted tunnel into multiple logical communication channels.
