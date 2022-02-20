@@ -33,5 +33,28 @@ In each Play we:
 - Then execute each set of instructions (Yum:)
 
 ### **Inventory**
+Inventory is where we maintain the structure of our network environment.
+An inventory file classifies nodes into groups:
+NAMES for nodes (webserver, databaseserver)
+
+NAMES point to specific machines within that environment:
+[webserver]
+web1.machine
+web2.machine
+web3.machine
+[databaseserver]
+db1.machine
+
 ### **How Ansible works**
+Ansible installed only on Local Machine (makes it Agentless).
+Local machine connects to different nodes in network
+
+#### **Local Machine contains:**
+1. Playbook with set of instructions to set up remote nodes
+2. Inventory to identify nodes
+Use secure SSH to connect to each of the servers (Encryption) an **Push a Playbook config** to each server to configure servers remotely
+The end goal is to have an environment (of nodes) which is consistent.
+
+
 ### **Ansible v Chef or Puppet**
+Push configurations do not need to set up client side configuration for communicating with the local server, as is the case with Pull configurations used in Chef and Puppet.
