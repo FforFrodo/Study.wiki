@@ -39,7 +39,6 @@ Server-client architecture- connecting SSH client instances with an SSH server.
 - **The connection protocol** multiplexes the encrypted tunnel into multiple logical communication channels.
 
 ### **TCP v UDP**
-https://www.lifesize.com/en/blog/tcp-vs-udp/#:~:text=TCP%20is%20a%20connection%2Doriented,is%20only%20possible%20with%20TCP. 
 - TCP is a **connection-oriented protocol**.
 - UDP is a **connectionless protocol**.
 TCP is slower than UDP.
