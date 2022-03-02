@@ -31,7 +31,8 @@ e.g. starting up a new pod when a deployment's `replicas` field is unsatisfied
 - If your cluster uses etcd as its backing store, make sure you have a back up plan for this data.  
 
 ### *kube-scheduler*
-- Control plane component which watches for newly created Pods with no assigned node, and selects a node for them to run on.
+- Control plane component which watches for newly created Pods with no assigned node, and selects a node for them to run on.  
+
 Factors taken into account for scheduling decisions include:
 - `Individual & collective resource requirements`  
 - `hardware / software / policy constraints`  
@@ -58,10 +59,11 @@ Some types of these controllers are:
 
 - As with kube-controller-manager, the cloud-controller-manager combines several logically independent control loops into a single binary that you run as a single process.
 - You can scale horizontally (run more than one copy) to improve performance or to help tolerate failures.  
-The following controllers can have cloud provider dependencies:
+
+The following controllers can have cloud provider dependencies:  
 - **Node controller:** For checking the clout provider to determine if a node has been deleted in the cloud after it stops responding.
 - **Route controller:** For setting up routes in the underlying cloud infrastructure.  
-- **Service controller:** Fr creating, updating and deleting cloud provider load balancers.  
+- **Service controller:** For creating, updating and deleting cloud provider load balancers.  
 
 ## *Node Components*
 Node components run on every node, maintaining running pods and providing the Kubernetes runtime environment.
