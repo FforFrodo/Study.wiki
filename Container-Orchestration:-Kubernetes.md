@@ -1,4 +1,4 @@
-## *K8s Cluster Structure:*
+## **K8s Cluster Structure:**
 - A Kubernetes cluster consists of a set of worker machines, called nodes, that run containerised applications. 
 - Every cluster has at least one worker node.  
 
@@ -9,11 +9,11 @@
 2. **The control plane manages:** 
  - the worker nodes and the Pods in the cluster.  
 
-**In Production environments**;  
-the control plane usually runs across multiple computers and a cluster usually runs multiple nodes,   
+### **In Production environments**  
+- The control plane usually runs across multiple computers and a cluster usually runs multiple nodes,   
 providing fault-tolerance and high availability.
 
-## *Control plane components* _(Master node)_
+## **Control plane components** _(Master node)_
 - The control planes components make global decisions about the cluster 
 e.g. scheduling,  
 - as well as detecting and responding to cluster events 
@@ -66,7 +66,7 @@ The following controllers can have cloud provider dependencies:
 - **Route controller:** `For setting up routes in the underlying cloud infrastructure.`  
 - **Service controller:** `For creating, updating and deleting cloud provider load balancers.`  
 
-## *Node Components*
+## **Node Components**
 Node components run on every node, maintaining running pods and providing the Kubernetes runtime environment.
 
 ### *kublet*
@@ -102,10 +102,7 @@ and any other implementation of the Kubernetes CRI (Container Runtime Interface)
 ### *Cluster Level Logging*
 - A cluster level logging mechanism is responsible for saving container logs to a central log store with search/browsing interface.
 
-### **Helm**
-### **Kubectl**
-
-## *Cloud Platforms*
+## **Cloud Platforms**
 ### *Google Cloud Platform*
 ### *AWS*
 ### *Azure*
