@@ -44,12 +44,13 @@ Factors taken into account for scheduling decisions include:
 
 ### *kube-controller-manager*
 - Control plane component that runs controller processes.
-- Logically each controller is a separate process, but to reduce complexity the are all compiled into a single binary and run in a single process.
+- Logically each controller is a separate process, but to reduce complexity the are all compiled into a single binary and run in a single process.  
+
 Some types of these controllers are:
-- **Node controller:** Responsible for noticing and responding when nodes go down.  
-- **Job controller:** Watches for job objects that represent one off tasks, then creates pods to run those tasks to completion.  
-- **Endpoints controller:** Populates the Endpoints object (that is, joins Services & Pods)`  
- **Service Account & Token controllers:** Create default accounts and API access tokens for new namespaces.  
+- **Node controller:** `Responsible for noticing and responding when nodes go down.`  
+- **Job controller:** `Watches for job objects that represent one off tasks, then creates pods to run those tasks to completion.`  
+- **Endpoints controller:** `Populates the Endpoints object (that is, joins Services & Pods)`  
+- **Service Account & Token controllers:** `Create default accounts and API access tokens for new namespaces.`  
 
 ### *cloud-controller-manager*
 - A Kubernetes control plane component that embeds cloud specific control logic.
@@ -61,9 +62,9 @@ Some types of these controllers are:
 - You can scale horizontally (run more than one copy) to improve performance or to help tolerate failures.  
 
 The following controllers can have cloud provider dependencies:  
-- **Node controller:** For checking the clout provider to determine if a node has been deleted in the cloud after it stops responding.
-- **Route controller:** For setting up routes in the underlying cloud infrastructure.  
-- **Service controller:** For creating, updating and deleting cloud provider load balancers.  
+- **Node controller:** `For checking the clout provider to determine if a node has been deleted in the cloud after it stops responding.`
+- **Route controller:** `For setting up routes in the underlying cloud infrastructure.`  
+- **Service controller:** `For creating, updating and deleting cloud provider load balancers.`  
 
 ## *Node Components*
 Node components run on every node, maintaining running pods and providing the Kubernetes runtime environment.
