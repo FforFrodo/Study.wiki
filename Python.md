@@ -5,9 +5,8 @@
 ## *Programs with Conditionals*
 ## *For Loops & While Loops*
 ## *Recursion*
-A recursive function is a function defined in terms of itself via self-referential expressions. This means that the function will continue to call itself and repeat it's behaviour until some condition is met to return a result.
 ## *Working with files*
 
-# **REST API libraries**
+# **REST API Python frameworks**
 ### **Flask**
 ### **Django**
