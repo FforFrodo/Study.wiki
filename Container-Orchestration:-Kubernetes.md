@@ -32,23 +32,23 @@ e.g. starting up a new pod when a deployment's `replicas` field is unsatisfied
 
 ### *kube-scheduler*
 - Control plane component which watches for newly created Pods with no assigned node, and selects a node for them to run on.
-- Factors taken into account for scheduling decisions include:
-`Individual & collective resource requirements`  
-`hardware / software / policy constraints`  
-`affinity and anti-affinity specifications`  
-`data locality`  
-`interworkload interference`  
-`deadlines`  
+Factors taken into account for scheduling decisions include:
+- `Individual & collective resource requirements`  
+- `hardware / software / policy constraints`  
+- `affinity and anti-affinity specifications`  
+- `data locality`  
+- `interworkload interference`  
+- `deadlines`  
 
 
 ### *kube-controller-manager*
 - Control plane component that runs controller processes.
 - Logically each controller is a separate process, but to reduce complexity the are all compiled into a single binary and run in a single process.
-- Some types of these controllers are:
-`**Node controller:** Responsible for noticing and responding when nodes go down.`  
-`**Job controller:** Watches for job objects that represent one off tasks, then creates pods to run those tasks to completion.`  
-`**Endpoints controller:** Populates the Endpoints object (that is, joins Services & Pods)`  
-`**Service Account & Token controllers:** Create default accounts and API access tokens for new namespaces.`  
+Some types of these controllers are:
+- **Node controller:** Responsible for noticing and responding when nodes go down.  
+- **Job controller:** Watches for job objects that represent one off tasks, then creates pods to run those tasks to completion.  
+- **Endpoints controller:** Populates the Endpoints object (that is, joins Services & Pods)`  
+ **Service Account & Token controllers:** Create default accounts and API access tokens for new namespaces.  
 
 ### *cloud-controller-manager*
 - A Kubernetes control plane component that embeds cloud specific control logic.
@@ -57,11 +57,11 @@ e.g. starting up a new pod when a deployment's `replicas` field is unsatisfied
 - If you are running Kubernetes on your own premises, or in a learning environment inside your PC, the cluster does not have a cloud controller manager.  
 
 - As with kube-controller-manager, the cloud-controller-manager combines several logically independent control loops into a single binary that you run as a single process.
-- You can scale horizontally (run more than one copy) to improve performance or to help tolerate failures.
-- The following controllers can have cloud provider dependencies:
-`**Node controller:** For checking the clout provider to determine if a node has been deleted in the cloud after it stops responding.`
-`**Route controller:** For setting up routes in the underlying cloud infrastructure.`  
-`**Service controller:** Fr creating, updating and deleting cloud provider load balancers.`  
+- You can scale horizontally (run more than one copy) to improve performance or to help tolerate failures.  
+The following controllers can have cloud provider dependencies:
+- **Node controller:** For checking the clout provider to determine if a node has been deleted in the cloud after it stops responding.
+- **Route controller:** For setting up routes in the underlying cloud infrastructure.  
+- **Service controller:** Fr creating, updating and deleting cloud provider load balancers.  
 
 ## *Node Components*
 Node components run on every node, maintaining running pods and providing the Kubernetes runtime environment.
