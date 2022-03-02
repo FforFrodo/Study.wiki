@@ -107,9 +107,8 @@ and any other implementation of the Kubernetes CRI (Container Runtime Interface)
 
 ## *Cloud Platforms*
 ### *Google Cloud Platform*
-### *Amazon Web Services*
+### *AWS*
 ### *Azure*
-### *Openshift*
-
+### *Openshift*
 
 https://kubernetes.io/docs/concepts/overview/components/
