@@ -1,5 +1,7 @@
 ## *K8s Cluster Structure:*
-- A Kubernetes cluster consists of a set of worker machines, called nodes, that run containerised applications. Every cluster has at least one worker node.  
+- A Kubernetes cluster consists of a set of worker machines, called nodes, that run containerised applications. 
+- Every cluster has at least one worker node.  
+
 ![](https://d33wubrfki0l68.cloudfront.net/2475489eaf20163ec0f54ddc1d92aa8d4c87c96b/e7c81/images/docs/components-of-kubernetes.svg)
 
 1. **The worker node(s):**  
@@ -15,16 +17,54 @@ providing fault-tolerance and high availability.
 - The control planes components make global decisions about the cluster 
 e.g. scheduling,  
 - as well as detecting and responding to cluster events 
-e.g. starting up a new pod when a deployment's replicas field is unsatisfied
+e.g. starting up a new pod when a deployment's `replicas` field is unsatisfied
 
 ### *kube-apiserver*
+- The API server is a component of the Kubernetes control plane that exposes the Kubernetes API.
+- The API server is the front end for the Kubernetes control plane.
+- The main implementation of Kubernetes API server is kube-apiserver.
+- kube-apiserver is designed to scale horizontally- that is by deploying more instances.
+- You can run several instances of kube-apiserver and balance traffic between those instances.  
+
 ### *etcd*
+- Consistent and highly available key value store used as Kubernetes backing store for all cluster data.
+- If your cluster uses etcd as its backing store, make sure you have a back up plan for this data.  
+
 ### *kube-scheduler*
+- Control plane component which watches for newly created Pods with no assigned node, and selects a node for them to run on.
+- Factors taken into account for scheduling decisions include:
+`Individual & collective resource requirements`  
+`hardware / software / policy constraints`  
+`affinity and anti-affinity specifications`  
+`data locality`  
+`interworkload interference`  
+`deadlines`  
+
+
 ### *kube-controller-manager*
+- Control plane component that runs controller processes.
+- Logically each controller is a separate process, but to reduce complexity the are all compiled into a single binary and run in a single process.
+- Some types of these controllers are:
+`**Node controller:** Responsible for noticing and responding when nodes go down.`  
+`**Job controller:** Watches for job objects that represent one off tasks, then creates pods to run those tasks to completion.`  
+`**Endpoints controller:** Populates the Endpoints object (that is, joins Services & Pods)`  
+`**Service Account & Token controllers:** Create default accounts and API access tokens for new namespaces.`  
+
 ### *cloud-controller-manager*
+- A Kubernetes control plane component that embeds cloud specific control logic.
+- The cloud controller manager lets you link your cluster into your cloud providers API, and separates out the components that interact with that cloud platform from components that only interact with your cluster.
+- The cloud controller manager only runs controllers that are specific to your cloud provider.
+- If you are running Kubernetes on your own premises, or in a learning environment inside your PC, the cluster does not have a cloud controller manager.  
+
+- As with kube-controller-manager, the cloud-controller-manager combines several logically independent control loops into a single binary that you run as a single process.
+- You can scale horizontally (run more than one copy) to improve performance or to help tolerate failures.
+- The following controllers can have cloud provider dependencies:
+`**Node controller:** For checking the clout provider to determine if a node has been deleted in the cloud after it stops responding.`
+`**Route controller:** For setting up routes in the underlying cloud infrastructure.`  
+`**Service controller:** Fr creating, updating and deleting cloud provider load balancers.`  
 
 ## *Node Components*
-Node components run on every node, mainting running pods and providing the Kubernetes runtime environment.
+Node components run on every node, maintaining running pods and providing the Kubernetes runtime environment.
 
 ### *kublet*
 - Kubelt is an agent that runs on each node in the cluster.  
