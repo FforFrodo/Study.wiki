@@ -2,7 +2,6 @@
 ## *Strings*
 ## *Lists & Tuples*
 ## *Dictionaries*
-## *Strings*
 ## *Programs with Conditionals*
 ## *Strings*
 ## *For Loops & While Loops*
