@@ -26,7 +26,7 @@ The Advantages of a Push configuration is that there's no overhead weight of a c
 - A Playbook is a set of instructions which configure the nodes.
 - Written in YAML.
 
-*Play 1 & Play 2*
+**Play 1 & Play 2**
 In each Play we:
 - Define nodes to target eg. [webserver] [databaseserver] (NAMES)
 - Within each server environment we define a task for each we wish to execute (eg. install apache task, start apache task, install MySQL task)
@@ -38,12 +38,12 @@ An inventory file classifies nodes into groups:
 NAMES for nodes (webserver, databaseserver)
 
 NAMES point to specific machines within that environment:
-`[webserver]
-web1.machine
-web2.machine
-web3.machine
-[databaseserver]
-db1.machine`
+`[webserver]`
+`web1.machine`
+`web2.machine`
+`web3.machine`
+`[databaseserver]`
+`db1.machine``
 
 ### *How Ansible works*
 Ansible installed only on Local Machine (makes it Agentless).
