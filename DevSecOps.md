@@ -1,4 +1,4 @@
-# **DevSecOps Philosophy **
+# DevSecOps Philosophy
 * **DevSecOps** is a trending practice in application security (AppSec) that involves introducing security earlier in the software development life cycle (SDLC). 
 * It also expands the collaboration between development and operations teams to integrate security teams in the software delivery cycle. 
 * DevSecOps requires a change in culture, process, and tools across these core functional teams and makes security a shared responsibility. 
