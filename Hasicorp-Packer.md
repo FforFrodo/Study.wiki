@@ -1,0 +1,7 @@
+HashiCorp Packer is a free and open-source tool for creating identical machine images for multiple platforms from a single source configuration. It can be used to build machine images for cloud providers like Amazon Web Services (AWS), Google Cloud Platform (GCP), and Microsoft Azure, as well as for virtualisation platforms like VMware and VirtualBox.
+
+Packer uses a simple configuration file, written in JSON or HashiCorp Configuration Language (HCL), to specify the components of the image, such as the operating system, software packages, and custom scripts. The configuration file is used to drive one or more "builders" that are responsible for creating the actual image.
+
+Packer can be used to automate the process of creating machine images, making it easy to create consistent, repeatable images across different platforms. This can be useful for creating development, staging, and production environments, as well as for testing and continuous integration. Additionally, Packer allows to use provisioners to install software, configure settings, etc, in the image on the post-creation process.
+
+Overall Packer is a very powerful tool for automating the image creation process for multiple platforms, it helps to manage and version your images, and make sure that your image has all the needed components, which is very useful for maintaining consistency and reproducibility in your development and deployment processes.
