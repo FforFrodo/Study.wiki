@@ -1,0 +1,7 @@
+Argo CD is a continuous delivery tool for Kubernetes. It allows developers to define their application in a Git repository and then automatically deploys changes to a specified environment, such as a development, staging, or production environment. Argo CD uses Kubernetes resources to manage the deployment process, and it can also roll back to previous versions of the application if needed.
+
+A common use case for Argo CD is in a microservices architecture, where a company has multiple services that make up their application. Each service is developed and maintained by different teams and is stored in a separate Git repository. Argo CD can be configured to monitor these repositories and automatically deploy new changes to the appropriate environment.
+
+For example, when a developer on the team makes a change to the "user-service" repository and pushes the change to the "master" branch, Argo CD can automatically deploy the update to the "staging" environment for testing. Once the update has been tested and approved, it can then be promoted to the "production" environment.
+
+This allows for faster and more efficient deployment of changes and helps to ensure that the application is always running the latest version.
