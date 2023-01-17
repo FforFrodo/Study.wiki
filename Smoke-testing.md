@@ -1,0 +1,7 @@
+A smoke test, also known as a "build verification test," is a type of test that is often included in a Continuous Integration/Continuous Deployment (CI/CD) pipeline. The purpose of a smoke test is to quickly verify that the application is working correctly and that it meets a minimum set of requirements before being deployed to further environments.
+
+Smoke tests are typically automated and are designed to cover the most critical functionality of the application. They are usually a subset of the full suite of tests that are run against the application and are intended to be run quickly, usually in a matter of minutes.
+
+In a typical CI/CD pipeline, smoke tests are run automatically after a build is completed and before the application is deployed to further environments. If the smoke tests fail, the pipeline stops and the build is marked as "failed." If the smoke tests pass, the pipeline continues and the application is deployed to the next environment, such as a staging or production environment.
+
+The goal of a smoke test is to catch any major issues with the application as early as possible in the pipeline, before they are deployed to more advanced stages. It helps to reduce the risk of introducing a broken or faulty version of the application to the production environment.
